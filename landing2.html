@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한성주 디자이너 포트폴리오 웹사이트</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #FAF9FF;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(124, 58, 237, 0.08);
+            box-shadow: 0 10px 30px -10px rgba(124, 58, 237, 0.05);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #7C3AED 0%, #4F46E5 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .circular-progress {
+            transition: stroke-dashoffset 1s ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="p-4 md:p-12 flex justify-center items-center min-h-screen relative overflow-x-hidden">
+
+    <!-- Decorative background ambient blobs -->
+    <div
+        class="absolute top-[-5%] left-[-5%] w-[450px] h-[450px] bg-purple-200/30 rounded-full blur-[100px] pointer-events-none z-0">
+    </div>
+    <div
+        class="absolute top-[35%] right-[-5%] w-[500px] h-[500px] bg-indigo-100/40 rounded-full blur-[120px] pointer-events-none z-0">
+    </div>
+    <div
+        class="absolute bottom-[-10%] left-[15%] w-[400px] h-[400px] bg-pink-100/20 rounded-full blur-[90px] pointer-events-none z-0">
+    </div>
+
+    <div class="w-full max-w-[960px] flex flex-col gap-8 z-10 relative">
+
+        <!-- 1. Hero / Header Section -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center min-h-[380px]">
+            <div class="md:col-span-6 flex flex-col justify-center">
+                <span class="text-purple-600 font-extrabold text-sm tracking-widest mb-3 uppercase">ABOUT ME</span>
+                <h1 class="text-4xl md:text-5xl font-black leading-[1.25] text-slate-800 tracking-tight">
+                    한성주<span class="font-medium text-slate-700">는</span><br>
+                    어떤 <span class="text-[#7C3AED]">SNS콘텐츠 마케터</span>일까?
+                </h1>
+                <p class="text-sm md:text-[14px] text-slate-500 leading-relaxed font-medium max-w-[420px] mt-5">
+                    사용자의 감정을 이해하고 브랜드의 이야기를 시각적으로 풀어내는 SNS콘텐츠 마케터 한성주입니다.<br>
+                    디자인과 마케팅 경험을 기반으로 기획부터 제작까지 연결할 수 있는 SNS콘텐츠 마케터가 되고 싶습니다.
+                </p>
+            </div>
+
+            <div class="md:col-span-6 relative w-full h-[380px] flex items-center justify-center">
+                <!-- Decorative concentric circles behind the avatar -->
+                <div class="absolute w-[260px] h-[260px] bg-purple-100/40 rounded-full z-0"></div>
+                <div class="absolute w-[200px] h-[200px] bg-purple-200/30 rounded-full z-0"></div>
+
+                <!-- 3D Character Illustration (with background removed profile.png) -->
+                <div
+                    class="absolute bottom-6 z-20 w-[155px] h-auto drop-shadow-[0_15px_30px_rgba(124,58,237,0.15)] transition-transform duration-500 hover:scale-105">
+                    <img src="./profile.png" alt="한성주 3D 캐릭터" class="w-full object-contain">
+                </div>
+
+                <!-- Floating speech bubbles -->
+                <div
+                    class="absolute top-10 left-[-10px] md:left-[-30px] glass-card px-4 py-2.5 rounded-2xl flex items-center gap-2.5 z-30 transition-transform duration-300 hover:-translate-y-1">
+                    <span class="text-lg">✈️</span>
+                    <div class="text-[11px] text-slate-600 leading-tight font-medium">여행을 통해<br><span
+                            class="font-bold text-slate-800">영감을 얻어요!</span></div>
+                </div>
+
+                <div
+                    class="absolute top-20 right-[-10px] md:right-[-30px] glass-card px-4 py-2.5 rounded-2xl flex items-center gap-2.5 z-30 transition-transform duration-300 hover:-translate-y-1">
+                    <span class="text-lg">🎭</span>
+                    <div class="text-[11px] text-slate-600 leading-tight font-medium">좋은 연극은<br><span
+                            class="font-bold text-slate-800">큰 힘이 돼요!</span></div>
+                </div>
+
+                <div
+                    class="absolute bottom-16 right-[-5px] md:right-[-20px] glass-card px-4 py-2.5 rounded-2xl flex items-center gap-2.5 z-30 transition-transform duration-300 hover:-translate-y-1">
+                    <span class="text-lg">🌱</span>
+                    <div class="text-[11px] text-slate-600 leading-tight font-medium">산책하며<br><span
+                            class="font-bold text-slate-800">생각을 정리해요.</span></div>
+                </div>
+
+                <!-- Floating Tool Badges -->
+                <div
+                    class="absolute top-12 right-24 bg-[#261300] text-[#FF9A00] font-black text-[10px] w-8 h-8 rounded-xl flex items-center justify-center shadow-md rotate-[12deg] z-10 border border-white/20">
+                    Ai</div>
+                <div
+                    class="absolute bottom-32 left-16 bg-[#2B0018] text-[#FF33A3] font-black text-[10px] w-8 h-8 rounded-xl flex items-center justify-center shadow-md rotate-[-12deg] z-10 border border-white/20">
+                    Id</div>
+                <div
+                    class="absolute bottom-12 left-28 bg-[#001C2B] text-[#00A3FF] font-black text-[10px] w-8 h-8 rounded-xl flex items-center justify-center shadow-md rotate-[8deg] z-10 border border-white/20">
+                    Ps</div>
+            </div>
+        </div>
+
+        <!-- 2. Personal Info & Core Capabilities Section -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+
+            <!-- Personal Info Card -->
+            <div class="md:col-span-5 glass-card p-6 md:p-8 rounded-[32px] flex flex-col justify-between gap-4">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 border-b pb-3 border-slate-100">
+                        <div class="w-9 h-9 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600">
+                            📅
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-semibold text-slate-400">생년월일</p>
+                            <p class="text-[13px] font-bold text-slate-800 mt-0.5">1998.01.11</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 border-b pb-3 border-slate-100">
+                        <div class="w-9 h-9 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600">
+                            👤
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-semibold text-slate-400">MBTI</p>
+                            <p class="text-[13px] font-bold text-slate-800 mt-0.5">INFP <span
+                                    class="text-[11px] font-normal text-slate-400">(상황에 따라 ENFP 변환)</span></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 border-b pb-3 border-slate-100">
+                        <div class="w-9 h-9 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600">
+                            💜
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-semibold text-slate-400">취미</p>
+                            <p class="text-[13px] font-bold text-slate-800 mt-0.5">여행, 연극보기, 산책</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 border-b pb-3 border-slate-100">
+                        <div class="w-9 h-9 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600">
+                            ✉️
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-semibold text-slate-400">E-mail</p>
+                            <p class="text-[13px] font-bold text-slate-800 font-mono mt-0.5">cpfl6355@naver.com</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 border-b pb-3 border-slate-100">
+                        <div class="w-9 h-9 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600">
+                            📷
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-semibold text-slate-400">Instagram</p>
+                            <p class="text-[13px] font-bold text-slate-800 mt-0.5">seong_o_o_ju</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-9 h-9 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600">
+                            💬
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-semibold text-slate-400">KakaoTalk ID</p>
+                            <p class="text-[13px] font-bold text-slate-800 mt-0.5">gkstjdwn123</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Capabilities Card (Circular Skill Rings) -->
+            <div class="md:col-span-7 glass-card p-6 md:p-8 rounded-[32px] flex flex-col justify-between">
+                <div>
+                    <h3 class="text-[14px] font-extrabold text-[#7C3AED] uppercase tracking-wide mb-6">CORE CAPABILITIES
+                        <span class="text-xs text-slate-400 font-normal lowercase">(핵심 역량)</span>
+                    </h3>
+                    <div class="grid grid-cols-3 gap-y-6 gap-x-2 justify-items-center">
+
+                        <!-- Skill 1: Ai Illustrator (80%) -->
+                        <div class="flex flex-col items-center">
+                            <div class="relative w-16 h-16 flex items-center justify-center">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="32" cy="32" r="28" class="stroke-slate-100" stroke-width="4.5"
+                                        fill="transparent" />
+                                    <circle cx="32" cy="32" r="28" class="stroke-purple-600 circular-progress"
+                                        stroke-width="4.5" fill="transparent" stroke-dasharray="175.9"
+                                        stroke-dashoffset="35.2" stroke-linecap="round" />
+                                </svg>
+                                <span class="absolute text-xs font-black text-slate-800">80%</span>
+                            </div>
+                            <span class="text-[11px] font-bold text-slate-700 mt-2.5 flex items-center gap-1.5">
+                                <span
+                                    class="bg-[#261300] text-[#FF9A00] px-1 py-0.5 rounded text-[8px] font-black leading-none">Ai</span>일러스트
+                            </span>
+                        </div>
+
+                        <!-- Skill 2: GTQ (80%) -->
+                        <div class="flex flex-col items-center">
+                            <div class="relative w-16 h-16 flex items-center justify-center">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="32" cy="32" r="28" class="stroke-slate-100" stroke-width="4.5"
+                                        fill="transparent" />
+                                    <circle cx="32" cy="32" r="28" class="stroke-purple-600 circular-progress"
+                                        stroke-width="4.5" fill="transparent" stroke-dasharray="175.9"
+                                        stroke-dashoffset="35.2" stroke-linecap="round" />
+                                </svg>
+                                <span class="absolute text-xs font-black text-slate-800">80%</span>
+                            </div>
+                            <span class="text-[11px] font-bold text-slate-700 mt-2.5 flex items-center gap-1.5">
+                                <span
+                                    class="bg-indigo-900 text-indigo-300 px-1 py-0.5 rounded text-[8px] font-black leading-none">GTQ</span>GTQ
+                            </span>
+                        </div>
+
+                        <!-- Skill 3: InDesign (70%) -->
+                        <div class="flex flex-col items-center">
+                            <div class="relative w-16 h-16 flex items-center justify-center">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="32" cy="32" r="28" class="stroke-slate-100" stroke-width="4.5"
+                                        fill="transparent" />
+                                    <circle cx="32" cy="32" r="28" class="stroke-purple-600 circular-progress"
+                                        stroke-width="4.5" fill="transparent" stroke-dasharray="175.9"
+                                        stroke-dashoffset="52.8" stroke-linecap="round" />
+                                </svg>
+                                <span class="absolute text-xs font-black text-slate-800">70%</span>
+                            </div>
+                            <span class="text-[11px] font-bold text-slate-700 mt-2.5 flex items-center gap-1.5">
+                                <span
+                                    class="bg-[#2B0018] text-[#FF33A3] px-1 py-0.5 rounded text-[8px] font-black leading-none">Id</span>InDesign
+                            </span>
+                        </div>
+
+                        <!-- Skill 4: Figma UI/UX (80%) -->
+                        <div class="flex flex-col items-center">
+                            <div class="relative w-16 h-16 flex items-center justify-center">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="32" cy="32" r="28" class="stroke-slate-100" stroke-width="4.5"
+                                        fill="transparent" />
+                                    <circle cx="32" cy="32" r="28" class="stroke-purple-600 circular-progress"
+                                        stroke-width="4.5" fill="transparent" stroke-dasharray="175.9"
+                                        stroke-dashoffset="35.2" stroke-linecap="round" />
+                                </svg>
+                                <span class="absolute text-xs font-black text-slate-800">80%</span>
+                            </div>
+                            <span class="text-[11px] font-bold text-slate-700 mt-2.5 flex items-center gap-1.5">
+                                <span
+                                    class="bg-slate-900 text-emerald-400 px-1 py-0.5 rounded text-[8px] font-black leading-none">Fi</span>Figma
+                            </span>
+                        </div>
+
+                        <!-- Skill 5: Generative AI (70%) -->
+                        <div class="flex flex-col items-center">
+                            <div class="relative w-16 h-16 flex items-center justify-center">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="32" cy="32" r="28" class="stroke-slate-100" stroke-width="4.5"
+                                        fill="transparent" />
+                                    <circle cx="32" cy="32" r="28" class="stroke-purple-600 circular-progress"
+                                        stroke-width="4.5" fill="transparent" stroke-dasharray="175.9"
+                                        stroke-dashoffset="52.8" stroke-linecap="round" />
+                                </svg>
+                                <span class="absolute text-xs font-black text-slate-800">70%</span>
+                            </div>
+                            <span
+                                class="text-[11px] font-bold text-slate-700 mt-2.5 flex flex-col items-center leading-none">
+                                <span class="text-center font-bold text-slate-700">생성형 AI</span>
+                                <span class="text-[9px] text-slate-400 font-normal mt-0.5">(Gemini, Claude, GPT)</span>
+                            </span>
+                        </div>
+
+                        <!-- Skill 6: Premiere Pro (50%) -->
+                        <div class="flex flex-col items-center">
+                            <div class="relative w-16 h-16 flex items-center justify-center">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="32" cy="32" r="28" class="stroke-slate-100" stroke-width="4.5"
+                                        fill="transparent" />
+                                    <circle cx="32" cy="32" r="28" class="stroke-purple-600 circular-progress"
+                                        stroke-width="4.5" fill="transparent" stroke-dasharray="175.9"
+                                        stroke-dashoffset="88.0" stroke-linecap="round" />
+                                </svg>
+                                <span class="absolute text-xs font-black text-slate-800">50%</span>
+                            </div>
+                            <span class="text-[11px] font-bold text-slate-700 mt-2.5 flex items-center gap-1.5">
+                                <span
+                                    class="bg-[#00142B] text-[#9A00FF] px-1 py-0.5 rounded text-[8px] font-black leading-none">Pr</span>프리미어
+                                프로
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Experience Timeline Section -->
+        <div class="glass-card p-6 md:p-8 rounded-[36px] w-full overflow-x-auto md:overflow-x-visible">
+            <h3 class="text-sm font-extrabold text-purple-600 uppercase tracking-widest mb-8">EXPERIENCE TIMELINE</h3>
+
+            <div class="relative flex flex-col md:flex-row gap-10 md:gap-0 justify-between items-start pt-2 md:pt-6 pl-9 md:pl-0 min-w-0 md:min-w-[850px]
+                       before:content-[''] before:absolute 
+                       before:top-0 before:left-[14px] before:w-[2px] before:h-full 
+                       md:before:top-9 md:before:left-0 md:before:w-full md:before:h-[2px] 
+                       before:bg-gradient-to-b md:before:bg-gradient-to-r 
+                       before:from-purple-300 before:via-indigo-200 before:to-purple-300 z-0">
+
+                <!-- 2016 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-28 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-purple-600 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 shrink-0">
+                        <span class="text-[10px]">🏢</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-purple-600 font-mono">2016</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">배재대학교<br><span
+                                class="text-[10px] text-slate-400 font-normal">중국학과 입학</span></p>
+                    </div>
+                </div>
+
+                <!-- 2018 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-28 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-purple-500 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 shrink-0">
+                        <span class="text-[10px]">🎪</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-purple-500 font-mono">2018</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">행사 기획 인턴<br><span
+                                class="text-[10px] text-slate-400 font-normal">축제 행사부스 운영</span></p>
+                    </div>
+                </div>
+
+                <!-- 2019-2020 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-36 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-purple-500 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 shrink-0">
+                        <span class="text-[10px]">👥</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-purple-500 font-mono">2019 ~ 2020</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">마케팅 연계전공<br>
+                            <span class="text-[10px] text-slate-400 font-normal">지역아동센터 홍보지 제작</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2021 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-28 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-purple-500 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 shrink-0">
+                        <span class="text-[10px]">🎓</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-purple-500 font-mono">2021</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">중국학과 졸업</p>
+                    </div>
+                </div>
+
+                <!-- 2022.10-2023.10 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-36 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-indigo-600 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 cursor-pointer shrink-0">
+                        <span class="text-[10px]">✏️</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-indigo-600 font-mono">2022.10 ~ 2023.10</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">
+                            편집디자인 전문가 수료<br>
+                            <span class="text-[10px] text-slate-400 font-normal">그린컴퓨터아트학원 🔍</span>
+                        </p>
+                    </div>
+
+                    <!-- Clean Interactive Popup Tooltip on Hover -->
+                    <div
+                        class="absolute bottom-[65px] left-0 md:left-1/2 md:-translate-x-1/2 scale-0 group-hover:scale-100 transition-all duration-300 origin-bottom bg-slate-800 text-white text-[10px] p-3 rounded-2xl shadow-xl border border-slate-700 w-52 md:w-48 z-40">
+                        <p class="font-bold border-b border-slate-700 pb-1 mb-1.5 text-[11px] text-purple-300">주요 포트폴리오
+                        </p>
+                        <ul class="space-y-1 text-slate-300 leading-tight">
+                            <li>• 카탈로그 - 페라리296 차량 제작</li>
+                            <li>• 매거진 - 제로웨이스트</li>
+                            <li>• 브로슈어 - 코리아에셋투자증권</li>
+                            <li>• 카드뉴스 및 상세페이지</li>
+                            <li>• 로고, 굿즈, 포스터 디자인 제작</li>
+                        </ul>
+                        <!-- Tooltip arrow -->
+                        <div
+                            class="absolute bottom-[-5px] left-10 md:left-1/2 md:-translate-x-1/2 w-2.5 h-2.5 bg-slate-800 rotate-45 border-r border-b border-slate-700/50">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-36 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-purple-600 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 cursor-pointer shrink-0">
+                        <span class="text-[10px]">📢</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-purple-600 font-mono">2024</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">
+                            대전 청년주간 서포터즈 🔍<br>
+                            <span class="text-[10px] text-slate-400 font-normal">카드뉴스 기획·제작 및 부스 운영</span>
+                        </p>
+                    </div>
+
+                    <!-- Clean Interactive Popup Tooltip on Hover -->
+                    <div
+                        class="absolute bottom-[65px] left-0 md:left-1/2 md:-translate-x-1/2 scale-0 group-hover:scale-100 transition-all duration-300 origin-bottom bg-slate-800 text-white text-[10px] p-3.5 rounded-2xl shadow-xl border border-slate-700 w-56 z-40">
+                        <p class="font-bold border-b border-slate-700 pb-1 mb-1.5 text-[11px] text-purple-300">📢 홍보팀
+                            서포터즈 활동</p>
+                        <ul class="space-y-1.5 text-slate-300 leading-tight">
+                            <li>• 홍보팀 카드뉴스 제작(기획, 제작)</li>
+                            <li>• 청년주간 서포터즈 부스 기획 및 2개월간 현장 운영</li>
+                            <li>• 현장 관객 참여 유도 및 SNS 온라인 홍보</li>
+                        </ul>
+                        <!-- Tooltip arrow -->
+                        <div
+                            class="absolute bottom-[-5px] left-10 md:left-1/2 md:-translate-x-1/2 w-2.5 h-2.5 bg-slate-800 rotate-45 border-r border-b border-slate-700/50">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2026.06 -->
+                <div class="relative z-10 flex flex-col items-start md:items-center w-full md:w-40 group pl-2 md:pl-0">
+                    <div
+                        class="absolute -left-[35px] top-0.5 md:relative md:left-auto md:top-auto w-7 h-7 rounded-full bg-white border-[3px] border-purple-600 flex items-center justify-center shadow-md mb-0 md:mb-3 transition-transform group-hover:scale-110 cursor-pointer shrink-0">
+                        <span class="text-[10px]">🤖</span>
+                    </div>
+                    <div class="flex flex-col items-start md:items-center text-left md:text-center">
+                        <span class="text-[11px] font-black text-purple-600 font-mono">2026.06 수료</span>
+                        <p class="text-[11px] text-slate-700 font-bold mt-1 leading-tight">
+                            AI 바이브코딩 수료 🔍<br>
+                            <span class="text-[10px] text-slate-400 font-normal">웹비즈니스 & 마케팅 실정</span>
+                        </p>
+                    </div>
+
+                    <!-- Clean Interactive Popup Tooltip on Hover -->
+                    <div
+                        class="absolute bottom-[65px] left-0 md:left-1/2 md:-translate-x-1/2 scale-0 group-hover:scale-100 transition-all duration-300 origin-bottom bg-slate-800 text-white text-[10px] p-3.5 rounded-2xl shadow-xl border border-slate-700 w-56 z-40">
+                        <p class="font-bold border-b border-slate-700 pb-1 mb-1.5 text-[11px] text-purple-300">[NCS산대특]
+                            교육 수료</p>
+                        <p class="text-slate-300 leading-normal font-medium">
+                            AI 바이브코딩 웹비즈니스구축 및 마케팅실정과정 수료
+                            <span class="text-purple-400 text-[9px] mt-1.5 block font-bold">📅 2026년 06월 수료</span>
+                        </p>
+                        <!-- Tooltip arrow -->
+                        <div
+                            class="absolute bottom-[-5px] left-1/2 -translate-x-1/2 w-2.5 h-2.5 bg-slate-800 rotate-45 border-r border-b border-slate-700/50">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 4. Strengths, Tools, Character (Three Columns Grid) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <!-- Strengths Column -->
+            <div class="glass-card p-6 rounded-[32px] flex flex-col justify-between relative overflow-hidden">
+                <div>
+                    <h4 class="text-sm font-extrabold text-purple-600 uppercase tracking-widest mb-5">STRENGTHS</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                                <span>기획력</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full"
+                                    style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                                <span>디자인 감각</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full"
+                                    style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                                <span>커뮤니케이션</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full"
+                                    style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                                <span>꼼꼼함</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full"
+                                    style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                                <span>트렌드 분석</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full"
+                                    style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                                <span>체력 (Health)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full"
+                                    style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3D style light bulb icon placed in bottom right corner -->
+                <div class="absolute bottom-2 right-2 w-12 h-12 opacity-80 select-none pointer-events-none">
+                    <span class="text-4xl">💡</span>
+                </div>
+            </div>
+
+            <!-- Tools & Works Column -->
+            <div class="glass-card p-6 rounded-[32px] flex flex-col justify-between relative overflow-hidden">
+                <div>
+                    <h4 class="text-sm font-extrabold text-[#7C3AED] uppercase tracking-widest mb-5">TOOLS & WORKS</h4>
+                    <div class="grid grid-cols-3 gap-2">
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-purple-600 shadow-sm hover:scale-105 transition-transform">
+                            Ai</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-blue-500 shadow-sm hover:scale-105 transition-transform">
+                            Ps</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-pink-500 shadow-sm hover:scale-105 transition-transform">
+                            Id</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-slate-800 shadow-sm hover:scale-105 transition-transform">
+                            Figma</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-purple-700 shadow-sm hover:scale-105 transition-transform">
+                            Pr</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-indigo-500 shadow-sm hover:scale-105 transition-transform">
+                            GTQ</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center font-black text-xs text-slate-700 shadow-sm hover:scale-105 transition-transform">
+                            Notion</div>
+                        <div
+                            class="bg-white/80 border border-slate-100 rounded-xl py-2 flex items-center justify-center text-xs text-indigo-500 shadow-sm hover:scale-105 transition-transform">
+                            ✨</div>
+                        <div class="col-span-1"></div>
+                    </div>
+                </div>
+                <!-- 3D style Folder icon placed in bottom right corner -->
+                <div class="absolute bottom-2 right-2 w-12 h-12 opacity-80 select-none pointer-events-none">
+                    <span class="text-4xl">📂</span>
+                </div>
+            </div>
+
+            <!-- Character radar chart Column -->
+            <div
+                class="glass-card p-6 rounded-[32px] flex flex-col items-center justify-center relative overflow-hidden">
+                <h4 class="text-sm font-extrabold text-indigo-600 uppercase tracking-widest mb-2 w-full text-left">
+                    CHARACTER</h4>
+
+                <div class="relative w-[180px] h-[180px] mt-2">
+                    <!-- Responsive pentagonal radar chart -->
+                    <svg viewBox="0 0 200 200" class="w-full h-full">
+                        <!-- Concentric pentagons (radar grid lines) -->
+                        <polygon points="100,30 167,78 141,157 59,157 33,78" fill="none" stroke="#E2E8F0"
+                            stroke-width="1" />
+                        <polygon points="100,47.5 150,83.75 130.75,142.75 69.25,142.75 50,83.75" fill="none"
+                            stroke="#E2E8F0" stroke-width="1" />
+                        <polygon points="100,65 133.5,90 120.5,128.5 79.5,128.5 66.5,90" fill="none" stroke="#E2E8F0"
+                            stroke-width="1" />
+                        <polygon points="100,82.5 117,95.5 110.25,114.25 89.75,114.25 83,95.5" fill="none"
+                            stroke="#E2E8F0" stroke-width="1" />
+
+                        <!-- Radar grid axes -->
+                        <line x1="100" y1="100" x2="100" y2="30" stroke="#E2E8F0" stroke-width="1" />
+                        <line x1="100" y1="100" x2="167" y2="78" stroke="#E2E8F0" stroke-width="1" />
+                        <line x1="100" y1="100" x2="141" y2="157" stroke="#E2E8F0" stroke-width="1" />
+                        <line x1="100" y1="100" x2="59" y2="157" stroke="#E2E8F0" stroke-width="1" />
+                        <line x1="100" y1="100" x2="33" y2="78" stroke="#E2E8F0" stroke-width="1" />
+
+                        <!-- actual character score polygon -->
+                        <!-- 1. 공감능력: 95% -> (100, 33.5) -->
+                        <!-- 2. 긍정적인 마인드: 85% -> (157, 81.5) -->
+                        <!-- 3. 아이디어 발상: 80% -> (132.8, 145.6) -->
+                        <!-- 4. 책임감: 90% -> (63.1, 151.3) -->
+                        <!-- 5. 트렌드 감각: 85% -> (43, 81.5) -->
+                        <polygon points="100,33.5 157,81.5 132.8,145.6 63.1,151.3 43,81.5"
+                            fill="rgba(124, 58, 237, 0.15)" stroke="#7C3AED" stroke-width="2" />
+
+                        <!-- Dots at score corners -->
+                        <circle cx="100" cy="33.5" r="3" fill="#7C3AED" />
+                        <circle cx="157" cy="81.5" r="3" fill="#7C3AED" />
+                        <circle cx="132.8" cy="145.6" r="3" fill="#7C3AED" />
+                        <circle cx="63.1" cy="151.3" r="3" fill="#7C3AED" />
+                        <circle cx="43" cy="81.5" r="3" fill="#7C3AED" />
+                    </svg>
+
+                    <!-- Profile character mini thumbnail in center (Perfect CSS Background Cropping) -->
+                    <div class="absolute inset-0 m-auto w-8 h-8 rounded-full border border-purple-200 bg-white/95 shadow-sm"
+                        style="background-image: url('./profile.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    </div>
+
+                    <!-- Labels mapped to corners (positioned absolutely around the SVG) -->
+                    <span
+                        class="absolute top-[-8px] left-[50%] -translate-x-[50%] text-[10px] font-bold text-slate-600 whitespace-nowrap">공감능력</span>
+                    <span
+                        class="absolute top-[68px] right-[-24px] text-[10px] font-bold text-slate-600 whitespace-nowrap leading-tight text-right">긍정적인<br>마인드</span>
+                    <span
+                        class="absolute bottom-[-10px] right-[8px] text-[10px] font-bold text-slate-600 whitespace-nowrap">아이디어
+                        발상</span>
+                    <span
+                        class="absolute bottom-[-10px] left-[16px] text-[10px] font-bold text-slate-600 whitespace-nowrap">책임감</span>
+                    <span
+                        class="absolute top-[68px] left-[-32px] text-[10px] font-bold text-slate-600 whitespace-nowrap">트렌드
+                        감각</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Footer (Contact Row) -->
+        <div
+            class="glass-card p-5 rounded-[24px] flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-bold gap-4">
+            <div class="flex items-center gap-2">
+                <span class="text-[#7C3AED] font-black tracking-wider text-sm">CONTACT</span>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 font-medium text-center sm:text-left">
+                <span>✉️ cpfl6355@naver.com</span>
+                <span>📸 seong_o_o_ju</span>
+                <span>💬 Kakao: gkstjdwn123</span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
