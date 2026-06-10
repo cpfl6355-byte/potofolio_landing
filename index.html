@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한성주 | Motion Studio Portfolio</title>
+    <link rel="stylesheet" href="styles.css?v=studio">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-graphics">
+            <!-- Floating shapes -->
+            <div class="floating-shape shape-cloud-1">
+                <svg viewBox="0 0 100 60" width="120" height="72">
+                    <path d="M 20 40 A 15 15 0 0 1 35 25 A 20 20 0 0 1 70 20 A 15 15 0 0 1 85 40 A 10 10 0 0 1 80 50 L 20 50 A 10 10 0 0 1 20 40 Z" fill="#fff" stroke="#000" stroke-width="4" />
+                </svg>
+            </div>
+            
+            <div class="floating-shape shape-cloud-2">
+                <svg viewBox="0 0 100 60" width="90" height="54">
+                    <path d="M 20 40 A 15 15 0 0 1 35 25 A 20 20 0 0 1 70 20 A 15 15 0 0 1 85 40 A 10 10 0 0 1 80 50 L 20 50 A 10 10 0 0 1 20 40 Z" fill="#fff" stroke="#000" stroke-width="4" />
+                </svg>
+            </div>
+
+            <div class="floating-shape shape-clapper">
+                <svg viewBox="0 0 120 100" width="120" height="100">
+                    <rect x="10" y="40" width="100" height="50" rx="6" ry="6" fill="#fff" stroke="#000" stroke-width="4" />
+                    <line x1="25" y1="55" x2="95" y2="55" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="25" y1="70" x2="75" y2="70" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <g transform="rotate(-15 10 30)">
+                        <rect x="10" y="20" width="100" height="15" fill="#ff8ebb" stroke="#000" stroke-width="4" />
+                        <path d="M 20 20 L 35 35 M 40 20 L 55 35 M 60 20 L 75 35 M 80 20 L 95 35" stroke="#3582ec" stroke-width="4" />
+                    </g>
+                </svg>
+            </div>
+
+            <div class="floating-shape shape-bubble">
+                <svg viewBox="0 0 140 100" width="140" height="100">
+                    <rect x="5" y="5" width="130" height="70" rx="8" ry="8" fill="#3582ec" stroke="#000" stroke-width="4" />
+                    <polygon points="40,75 50,90 60,75" fill="#3582ec" stroke="#000" stroke-width="4" />
+                    <circle cx="20" cy="20" r="4" fill="#fff" />
+                    <circle cx="20" cy="35" r="4" fill="#fff" />
+                    <circle cx="20" cy="50" r="4" fill="#fff" />
+                    
+                    <rect x="35" y="17" width="40" height="6" rx="2" ry="2" fill="#000" />
+                    <rect x="80" y="17" width="20" height="6" rx="2" ry="2" fill="#ff8ebb" />
+                    
+                    <rect x="35" y="32" width="25" height="6" rx="2" ry="2" fill="#ff8ebb" />
+                    <rect x="65" y="32" width="50" height="6" rx="2" ry="2" fill="#fff" />
+                    
+                    <rect x="35" y="47" width="60" height="6" rx="2" ry="2" fill="#000" />
+                </svg>
+            </div>
+        </div>
+        
+        <div class="hero-header">
+            <div class="hero-top-left">
+                <div class="year">EST. 1998</div>
+                <div class="subtitle">MOTION & WEB DESIGN LAB</div>
+            </div>
+            <div class="hero-top-right">
+                <div class="name">한성주</div>
+                <div class="name-sub">SEONGJU STUDIO</div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-label">Motion Graphics & Web Design</div>
+            <h1 class="hero-title">SEONGJU<br>STUDIO</h1>
+            <p class="hero-subtitle">사용자의 감정을 이해하고 브랜드의 이야기를 시각적으로 풀어내는 웹디자이너 한성주입니다.</p>
+            
+            <!-- Animated Keyframe Timeline Bar -->
+            <div class="keyframe-track">
+                <div class="keyframe-playhead"></div>
+                <div class="keyframe-marker" style="left: 10%;"></div>
+                <div class="keyframe-marker" style="left: 40%;"></div>
+                <div class="keyframe-marker" style="left: 70%;"></div>
+                <div class="keyframe-marker" style="left: 90%;"></div>
+            </div>
+
+            <button class="btn btn-primary" onclick="scrollToSection('about')" style="margin-top: 2rem;">
+                Enter Workshop
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </button>
+        </div>
+
+        <div class="hero-footer">
+            <span class="footer-text">juai_studio</span>
+        </div>
+    </section>
+
+    <!-- About Section (Workspace Desk concept) -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="projects-header">
+                <span class="project-role" style="background-color: #3582ec; margin-bottom: 0.5rem;">STUDIO VISITOR</span>
+                <h2 class="section-title">My Workspace</h2>
+                <div class="accent-line"></div>
+                <p class="about-text" style="text-align: center; max-width: 600px; margin: 0 auto 3rem auto;">
+                    책상 위에 놓인 클립보드와 작업 노트를 통해 프로필과 지원 내용을 확인해보세요!
+                </p>
+            </div>
+
+            <!-- Workspace Desk Mat Container -->
+            <div class="desk-mat">
+                
+                <!-- Left: Wooden Clipboard (Basic Info & Skills) -->
+                <div class="clipboard-card">
+                    <div class="clipboard-clip"></div>
+                    <div class="clipboard-paper">
+                        <div class="about-image-container">
+                            <img src="avatar.png" alt="한성주 프로필 일러스트" class="profile-img">
+                        </div>
+                        
+                        <div class="profile-details">
+                            <h3 class="profile-name">한성주 (Han Seongju)</h3>
+                            <p class="profile-bio">기획부터 웹 퍼블리싱, 비주얼 제작까지 아우르는 올라운더 디자이너</p>
+                            
+                            <div class="clipboard-details-list">
+                                <div class="detail-row">
+                                    <span class="detail-lbl">Birth:</span>
+                                    <span class="detail-val">1998.01.11 (28세)</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-lbl">MBTI:</span>
+                                    <span class="detail-val">INFP (상황에 따라 ENFP)</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-lbl">Hobbies:</span>
+                                    <span class="detail-val">여행, 연극, 산책, 스포츠 관람, 금융공부</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-lbl">Region:</span>
+                                    <span class="detail-val">대전 동구</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="clipboard-skills">
+                            <h4 class="skills-section-title">CORE SKILLS</h4>
+                            <div class="skills-container-grid">
+                                <span class="badge-skill">Photoshop (GTQ 1급)</span>
+                                <span class="badge-skill">Illustrator (GTQ 1급)</span>
+                                <span class="badge-skill">InDesign</span>
+                                <span class="badge-skill">Figma</span>
+                                <span class="badge-skill">Premiere Pro</span>
+                                <span class="badge-skill">HTML & CSS</span>
+                                <span class="badge-skill">Notion</span>
+                                <span class="badge-skill">기획 및 문서작성</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Spiral Ring Notepad (EXPERIENCE TIMELINE) -->
+                <div class="notepad-card">
+                    <div class="notepad-rings">
+                        <div class="notepad-ring"></div>
+                        <div class="notepad-ring"></div>
+                        <div class="notepad-ring"></div>
+                        <div class="notepad-ring"></div>
+                        <div class="notepad-ring"></div>
+                        <div class="notepad-ring"></div>
+                    </div>
+                    <div class="notepad-content">
+                        <h4 class="tab-title" style="border-left: 5px solid #3582ec; margin-bottom: 1.5rem;">EXPERIENCE TIMELINE</h4>
+                        <div class="timeline" style="margin-top: 0.5rem;">
+                            <!-- Item 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2016</div>
+                                <div class="timeline-title">🏢 배재대학교</div>
+                                <div class="timeline-desc">중국학과 입학</div>
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2018</div>
+                                <div class="timeline-title">🎪 행사 기획 인턴</div>
+                                <div class="timeline-desc">축제 행사부스 운영</div>
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2019 ~ 2020</div>
+                                <div class="timeline-title">👥 마케팅 연계전공</div>
+                                <div class="timeline-desc">지역아동센터 홍보지 제작</div>
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2021</div>
+                                <div class="timeline-title">🎓 중국학과 졸업</div>
+                                <div class="timeline-desc">배재대학교 졸업</div>
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2022.10 ~ 2023.10</div>
+                                <div class="timeline-title">✏️ 편집디자인 전문가 수료</div>
+                                <div class="timeline-desc">
+                                    <div>그린컴퓨터아트학원 수료</div>
+                                    <button class="toggle-sublist-btn" onclick="toggleSublist(this)">주요 포트폴리오 보기 ▼</button>
+                                    <div class="timeline-sublist collapsed">
+                                        <div class="sublist-title">주요 포트폴리오</div>
+                                        <ul>
+                                            <li>• 카탈로그 - 페라리296 차량 제작</li>
+                                            <li>• 매거진 - 제로웨이스트</li>
+                                            <li>• 브로슈어 - 코리아에셋투자증권</li>
+                                            <li>• 카드뉴스 및 상세페이지</li>
+                                            <li>• 로고, 굿즈, 포스터 디자인 제작</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2024</div>
+                                <div class="timeline-title">📢 대전 청년주간 서포터즈</div>
+                                <div class="timeline-desc">
+                                    <div>카드뉴스 기획·제작 및 부스 운영</div>
+                                    <button class="toggle-sublist-btn" onclick="toggleSublist(this)">홍보팀 서포터즈 활동 보기 ▼</button>
+                                    <div class="timeline-sublist collapsed">
+                                        <div class="sublist-title">홍보팀 서포터즈 활동</div>
+                                        <ul>
+                                            <li>• 홍보팀 카드뉴스 제작(기획, 제작)</li>
+                                            <li>• 청년주간 서포터즈 부스 기획 및 2개월간 현장 운영</li>
+                                            <li>• 현장 관객 참여 유도 및 SNS 온라인 홍보</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Item 7 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2026.06 수료</div>
+                                <div class="timeline-title">🤖 AI 바이브코딩 수료</div>
+                                <div class="timeline-desc">웹비즈니스 구축 및 마케팅 실무 과정 수료</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section (Workshop Desk Concept) -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="projects-header">
+                <span class="project-role" style="background-color: #ff8ebb; margin-bottom: 0.5rem;">WORKSHOP ITEMS</span>
+                <h2 class="section-title">Motion Desk</h2>
+                <div class="accent-line"></div>
+                <p class="about-text" style="text-align: center; max-width: 600px; margin: 0 auto 3rem auto;">
+                    작업실 책상 위에 놓인 장비와 오브젝트를 클릭하여 진행했던 프로젝트 파일들을 확인해보세요!
+                </p>
+            </div>
+
+            <!-- Virtual Desktop Workspace Layout -->
+            <div class="desk-workspace">
+                
+                <!-- Object 1: Clapperboard -->
+                <div class="desk-item object-clapperboard" onclick="openProjectModal('modal-project-1')">
+                    <div class="item-visual">
+                        <svg viewBox="0 0 160 160" width="100%" height="100%">
+                            <!-- Shadow -->
+                            <rect x="25" y="45" width="110" height="90" rx="8" fill="#000" />
+                            <!-- Board body -->
+                            <rect x="20" y="40" width="110" height="90" rx="8" fill="#fff" stroke="#000" stroke-width="4" />
+                            <!-- Chalkboard text area -->
+                            <rect x="28" y="75" width="94" height="46" fill="#000" />
+                            <!-- Text/Lines inside clapper -->
+                            <line x1="38" y1="88" x2="112" y2="88" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+                            <line x1="38" y1="102" x2="92" y2="102" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+                            
+                            <!-- Clapper Top (Tilted) -->
+                            <g transform="rotate(-18 20 40)">
+                                <rect x="20" y="20" width="110" height="16" fill="#ff8ebb" stroke="#000" stroke-width="4" />
+                                <path d="M 30 20 L 45 36 M 55 20 L 70 36 M 80 20 L 95 36 M 105 20 L 120 36" stroke="#3582ec" stroke-width="4" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="item-info">
+                        <span class="item-tag">Project 01</span>
+                        <h4 class="item-name">보이스뱅킹앱</h4>
+                    </div>
+                </div>
+
+                <!-- Object 2: Keyframe Panel -->
+                <div class="desk-item object-keyframe" onclick="openProjectModal('modal-project-2')">
+                    <div class="item-visual">
+                        <svg viewBox="0 0 160 160" width="100%" height="100%">
+                            <!-- Shadow -->
+                            <rect x="15" y="35" width="130" height="90" rx="8" fill="#000" />
+                            <!-- Panel body -->
+                            <rect x="10" y="30" width="130" height="90" rx="8" fill="#fff" stroke="#000" stroke-width="4" />
+                            <!-- Header bar -->
+                            <rect x="10" y="30" width="130" height="24" rx="8" fill="#3582ec" stroke="#000" stroke-width="4" />
+                            <circle cx="24" cy="42" r="4" fill="#ff8ebb" stroke="#000" stroke-width="1.5" />
+                            <circle cx="36" cy="42" r="4" fill="#fff" stroke="#000" stroke-width="1.5" />
+                            <!-- Timeline tracks -->
+                            <line x1="20" y1="70" x2="130" y2="70" stroke="#000" stroke-width="3" stroke-dasharray="4,4" />
+                            <line x1="20" y1="94" x2="130" y2="94" stroke="#000" stroke-width="3" stroke-dasharray="4,4" />
+                            <!-- Keyframe diamonds -->
+                            <path d="M 45 65 L 50 70 L 45 75 L 40 70 Z" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            <path d="M 95 65 L 100 70 L 95 75 L 90 70 Z" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            
+                            <path d="M 70 89 L 75 94 L 70 99 L 65 94 Z" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            <path d="M 115 89 L 120 94 L 115 99 L 110 94 Z" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            
+                            <!-- Current Time Indicator (Playhead) -->
+                            <line x1="80" y1="54" x2="80" y2="110" stroke="#000" stroke-width="3" />
+                            <polygon points="74,54 86,54 80,64" fill="#000" />
+                        </svg>
+                    </div>
+                    <div class="item-info">
+                        <span class="item-tag">Project 02</span>
+                        <h4 class="item-name">댕냥메디 (이커머스)</h4>
+                    </div>
+                </div>
+
+                <!-- Object 3: Storyboard Notebook -->
+                <div class="desk-item object-storyboard" onclick="openProjectModal('modal-project-3')">
+                    <div class="item-visual">
+                        <svg viewBox="0 0 160 160" width="100%" height="100%">
+                            <!-- Shadow -->
+                            <rect x="25" y="35" width="110" height="95" rx="6" fill="#000" />
+                            <!-- Notebook base -->
+                            <rect x="20" y="30" width="110" height="95" rx="6" fill="#fff" stroke="#000" stroke-width="4" />
+                            <!-- Spiral bindings on the left -->
+                            <rect x="14" y="40" width="12" height="6" rx="2" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            <rect x="14" y="55" width="12" height="6" rx="2" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            <rect x="14" y="70" width="12" height="6" rx="2" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            <rect x="14" y="85" width="12" height="6" rx="2" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            <rect x="14" y="100" width="12" height="6" rx="2" fill="#ff8ebb" stroke="#000" stroke-width="2" />
+                            
+                            <!-- Storyboard Frame 1 -->
+                            <rect x="36" y="45" width="38" height="28" fill="#fff" stroke="#000" stroke-width="2" />
+                            <line x1="42" y1="52" x2="68" y2="52" stroke="#ff8ebb" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="55" cy="63" r="5" fill="#3582ec" stroke="#000" stroke-width="1.5" />
+                            
+                            <!-- Storyboard Frame 2 -->
+                            <rect x="86" y="45" width="38" height="28" fill="#fff" stroke="#000" stroke-width="2" />
+                            <line x1="92" y1="52" x2="118" y2="52" stroke="#ff8ebb" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="105" cy="63" r="5" fill="#3582ec" stroke="#000" stroke-width="1.5" />
+                            
+                            <!-- Storyboard Frame 3 -->
+                            <rect x="36" y="85" width="38" height="28" fill="#fff" stroke="#000" stroke-width="2" />
+                            <rect x="86" y="85" width="38" height="28" fill="#fff" stroke="#000" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <div class="item-info">
+                        <span class="item-tag">Project 03</span>
+                        <h4 class="item-name">CJ 카드뉴스 리뉴얼</h4>
+                    </div>
+                </div>
+
+                <!-- Object 4: Render Monitor -->
+                <div class="desk-item object-monitor" onclick="openProjectModal('modal-project-4')">
+                    <div class="item-visual">
+                        <svg viewBox="0 0 160 160" width="100%" height="100%">
+                            <!-- Shadow -->
+                            <rect x="25" y="30" width="110" height="85" rx="10" fill="#000" />
+                            <!-- Monitor Bezel -->
+                            <rect x="20" y="25" width="110" height="85" rx="10" fill="#fff" stroke="#000" stroke-width="4" />
+                            <!-- Inner Screen -->
+                            <rect x="28" y="33" width="94" height="62" rx="4" fill="#000" />
+                            <!-- Stand neck -->
+                            <rect x="65" y="110" width="30" height="20" fill="#fff" stroke="#000" stroke-width="4" />
+                            <!-- Stand base -->
+                            <polygon points="50,130 110,130 100,122 60,122" fill="#000" />
+                            
+                            <!-- Display text/graphics inside screen -->
+                            <text x="75" y="60" fill="#ff8ebb" font-family="'Montserrat', sans-serif" font-weight="900" font-size="10" text-anchor="middle">RENDERING</text>
+                            
+                            <!-- Progress Bar -->
+                            <rect x="40" y="74" width="70" height="8" rx="4" ry="4" fill="#fff" stroke="#000" stroke-width="1.5" />
+                            <rect x="42" y="76" width="45" height="4" rx="2" ry="2" fill="#3582ec" />
+                        </svg>
+                    </div>
+                    <div class="item-info">
+                        <span class="item-tag">Project 04</span>
+                        <h4 class="item-name">상세페이지 제작</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Corkboard Memo Board concept) -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="projects-header">
+                <span class="project-role" style="background-color: #ff8ebb; margin-bottom: 0.5rem;">GET IN TOUCH</span>
+                <h2 class="section-title">Memo Board</h2>
+                <div class="accent-line"></div>
+                <p class="about-text" style="text-align: center; max-width: 600px; margin: 0 auto 3rem auto;">
+                    작업실 보드에 핀으로 고정된 메모지들을 클릭해 저와 직접 연결해보세요!
+                </p>
+            </div>
+
+            <!-- Workspace Corkboard layout -->
+            <div class="memo-board">
+                
+                <!-- Email sticky note -->
+                <a href="mailto:cpfl6355@naver.com" class="sticky-note note-yellow" style="transform: rotate(-2.5deg);">
+                    <div class="note-pin"></div>
+                    <div class="note-top">
+                        <span class="note-tag">Naver Mail</span>
+                        <h4 class="note-title">Email Me</h4>
+                    </div>
+                    <div class="note-body">
+                        <p class="note-text">cpfl6355@naver.com</p>
+                        <p class="note-subtext">언제든 메일 남겨주시면 빠르게 답변드리겠습니다!</p>
+                    </div>
+                </a>
+
+                <!-- KakaoTalk sticky note -->
+                <div class="sticky-note note-pink" style="transform: rotate(2deg);" onclick="alert('카카오톡 ID: gkstjdwn123');">
+                    <div class="note-pin"></div>
+                    <div class="note-top">
+                        <span class="note-tag">KakaoTalk</span>
+                        <h4 class="note-title">Kakao Chat</h4>
+                    </div>
+                    <div class="note-body">
+                        <p class="note-text">ID: gkstjdwn123</p>
+                        <p class="note-subtext">카카오톡 아이디 검색을 통해 실시간 대화가 가능합니다.</p>
+                    </div>
+                </div>
+
+                <!-- Instagram sticky note -->
+                <a href="https://www.instagram.com/juai_studio?igsh=MTBmZXNkNzh5Z3d5Zg%3D%3D&utm_source=qr" target="_blank" class="sticky-note note-blue" style="transform: rotate(-1.5deg);">
+                    <div class="note-pin"></div>
+                    <div class="note-top">
+                        <span class="note-tag">Instagram</span>
+                        <h4 class="note-title">My Studio</h4>
+                    </div>
+                    <div class="note-body">
+                        <p class="note-text">@juai_studio</p>
+                        <p class="note-subtext">모션그래픽 작업 과정과 스터디 작업물이 올라오는 계정입니다.</p>
+                    </div>
+                </a>
+
+                <!-- Notion Portfolio sticky note -->
+                <a href="https://app.notion.com/p/Portfolio-365cb210d33880aabe5fd40ade205893" target="_blank" class="sticky-note note-white" style="transform: rotate(3deg);">
+                    <div class="note-pin"></div>
+                    <div class="note-top">
+                        <span class="note-tag">Notion Site</span>
+                        <h4 class="note-title">Notion CV</h4>
+                    </div>
+                    <div class="note-body">
+                        <p class="note-text">Notion Portfolio</p>
+                        <p class="note-subtext">더 디테일한 이력서 및 노션 경력 기술서 사이트로 바로 이동합니다.</p>
+                    </div>
+                </a>
+
+                <!-- Linktree sticky note -->
+                <a href="https://linktr.ee/ju.ai.studio?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZnRzaASV78VleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeLSKOl93enOwBzgkBNQRr3nujAI1iA-e9lkYY5k43eYTgoAGWJlfmk5-W4OA_aem_YWdncwBVX8acMNSVjmzSjE93JLxm&brid=YWdncwEEI7QQ37SI6CBu62ffzQeF" target="_blank" class="sticky-note note-green" style="transform: rotate(-2deg);">
+                    <div class="note-pin"></div>
+                    <div class="note-top">
+                        <span class="note-tag">Linktree</span>
+                        <h4 class="note-title">Linktree</h4>
+                    </div>
+                    <div class="note-body">
+                        <p class="note-text">My Links</p>
+                        <p class="note-subtext">모든 포트폴리오 채널과 이력을 한 번에 확인할 수 있는 링크트리로 이동합니다.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer-text">© 2026 Han Seongju. Designed & Developed with care.</p>
+    </footer>
+
+    <!-- PROJECT MODAL OVERLAYS (Adobe Style Windows) -->
+
+    <!-- Project 01 Modal: Voice Banking App -->
+    <div class="modal-overlay" id="modal-project-1">
+        <div class="retro-window">
+            <div class="window-header">
+                <div class="header-title">project_01_voicebanking.aep</div>
+                <div class="header-controls">
+                    <button class="win-btn win-close" onclick="closeProjectModal('modal-project-1')">×</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="modal-project-layout">
+                    <div class="modal-project-media">
+                        <img class="modal-thumbnail" src="https://cdn-bastani.stunning.kr/prod/portfolios/b2f304bf-e09d-499e-b948-81afa02eb3c2/covers/QChZgkSi6Q27HJyK.%EB%85%B8%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EC%8D%B8%EB%84%A4%EC%9D%BC%EC%9A%A9.png.small?t=crop&q=60&f=webp&e=0x0&s=1254x1254" alt="보이스뱅킹 앱 썸네일" />
+                    </div>
+                    <div class="modal-project-info">
+                        <span class="project-role" style="background: #3582ec; margin-bottom: 0.5rem; color: #fff;">UI/UX DESIGN & PUBLISHING</span>
+                        <h3 class="modal-project-title">보이스뱅킹 앱 서비스</h3>
+                        <p class="project-subtitle">시니어 금융 취약계층 특화 모바일 뱅킹 서비스</p>
+                        
+                        <div class="info-group">
+                            <span class="group-label">기본 정보</span>
+                            <span class="group-value">2026.03 ~ 2026.06 | 기획, UI/UX 설계, 퍼블리싱</span>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">사용 기술</span>
+                            <div class="project-skills" style="margin-top: 0.5rem;">
+                                <span class="skill-badge">Figma</span>
+                                <span class="skill-badge">React Native</span>
+                                <span class="skill-badge">Styled Components</span>
+                                <span class="skill-badge">STT API</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">기획 의도 및 구현 내용</span>
+                            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6; margin-top: 0.5rem;">
+                                디지털 소외 계층인 시니어 학부모와 어르신들의 모바일 금융 장벽을 허물기 위해 설계된 앱입니다. SWOT 분석 및 가상 페르소나 3명 정의를 시작으로 핵심 필수 기능 3가지를 정리했습니다. 복잡한 뱅킹 절차를 최소화한 <strong>'목소리 송금 명령'</strong>과 가독성을 대폭 확대한 <strong>'빅버튼 중심 레이아웃'</strong>을 기획/디자인하고 직접 퍼블리싱까지 구현했습니다.
+                            </p>
+                        </div>
+                        
+                        <div class="modal-btn-group" style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1.5rem;">
+                            <a href="https://voicebank-dopczzqru-hanseongju.vercel.app" target="_blank" class="btn btn-primary" style="width: 100%; justify-content: center; margin: 0;">
+                                실행 파일 열기 (Vercel App)
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <a href="https://notefolio.net/sj63557455/461768" target="_blank" class="btn btn-blue" style="width: 100%; justify-content: center; margin: 0;">
+                                웹소개서 (Notefolio)
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project 02 Modal: 댕냥메디 -->
+    <div class="modal-overlay" id="modal-project-2">
+        <div class="retro-window">
+            <div class="window-header">
+                <div class="header-title">project_02_petshop_ecom.prproj</div>
+                <div class="header-controls">
+                    <button class="win-btn win-close" onclick="closeProjectModal('modal-project-2')">×</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="modal-project-layout">
+                    <div class="modal-project-media">
+                        <img class="modal-thumbnail" src="https://cdn-bastani.stunning.kr/prod/portfolios/b2f304bf-e09d-499e-b948-81afa02eb3c2/covers/7H2JxK9L46rCFpaE.%EC%9B%B9%EC%86%8C%EA%B0%9C%ED%8E%98%EC%9D%B4%EC%A7%80_main%20%284%29.png.small?t=crop&q=60&f=webp&e=3x0&s=756x756" alt="댕냥메디 썸네일" />
+                    </div>
+                    <div class="modal-project-info">
+                        <span class="project-role" style="background: #ff8ebb; margin-bottom: 0.5rem; color: #000;">WEB PUBLISHING & UI/UX DESIGN</span>
+                        <h3 class="modal-project-title">댕냥메디 (반려동물 이커머스)</h3>
+                        <p class="project-subtitle">맞춤형 영양 구독 및 헬스케어 쇼핑 플랫폼</p>
+                        
+                        <div class="info-group">
+                            <span class="group-label">기본 정보</span>
+                            <span class="group-value">2026.02 ~ 2026.04 | 쇼핑몰 디자인 리뉴얼 & 퍼블리싱</span>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">사용 기술</span>
+                            <div class="project-skills" style="margin-top: 0.5rem;">
+                                <span class="skill-badge">Vue.js</span>
+                                <span class="skill-badge">TailwindCSS</span>
+                                <span class="skill-badge">Figma</span>
+                                <span class="skill-badge">Node.js</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">프로젝트 세부사항</span>
+                            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6; margin-top: 0.5rem;">
+                                반려동물의 질병 증상 기반 맞춤 필터 및 정기구독 신청 프로세스를 간결하게 연결한 이커머스 웹 프로젝트입니다. 결제 모듈 연동 및 진단 자가테스트 레이아웃을 반응형 환경에 완전 매칭하도록 코딩하여, 높은 구매 전환율을 기록할 수 있는 비즈니스 UI를 다듬었습니다.
+                            </p>
+                        </div>
+                        
+                        <div class="modal-btn-group" style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1.5rem;">
+                            <a href="https://petshop-git-main-hanseongju.vercel.app/" target="_blank" class="btn btn-primary" style="width: 100%; justify-content: center; margin: 0;">
+                                실행 파일 열기 (Vercel Web)
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <a href="https://notefolio.net/sj63557455/461737" target="_blank" class="btn btn-blue" style="width: 100%; justify-content: center; margin: 0;">
+                                웹소개서 (Notefolio)
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project 03 Modal: CJ제일제당 카드뉴스 -->
+    <div class="modal-overlay" id="modal-project-3">
+        <div class="retro-window">
+            <div class="window-header">
+                <div class="header-title">project_03_cj_cardnews.psd</div>
+                <div class="header-controls">
+                    <button class="win-btn win-close" onclick="closeProjectModal('modal-project-3')">×</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="modal-project-layout">
+                    <div class="modal-project-media">
+                        <img class="modal-thumbnail" src="https://cdn-bastani.stunning.kr/prod/portfolios/b2f304bf-e09d-499e-b948-81afa02eb3c2/covers/ETXpxVSj8kqJwDXh.T6Ci5a86AJaQ2Nu6.CJ%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9%20%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A46%EC%9E%A5%20%283%29.png.small?t=crop&q=60&f=webp&e=0x26&s=1079x1079" alt="CJ 카드뉴스 썸네일" />
+                    </div>
+                    <div class="modal-project-info">
+                        <span class="project-role" style="background: #3582ec; margin-bottom: 0.5rem; color: #fff;">VISUAL & CONTENT DESIGN</span>
+                        <h3 class="modal-project-title">CJ제일제당 브랜드 카드뉴스</h3>
+                        <p class="project-subtitle">소셜미디어 마케팅 타깃형 콘텐츠 리브랜딩</p>
+                        
+                        <div class="info-group">
+                            <span class="group-label">기본 정보</span>
+                            <span class="group-value">2026.04 ~ 2026.05 | SNS 채널 기획 및 디자인 작업</span>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">사용 기술</span>
+                            <div class="project-skills" style="margin-top: 0.5rem;">
+                                <span class="skill-badge">Photoshop</span>
+                                <span class="skill-badge">Illustrator</span>
+                                <span class="skill-badge">콘텐츠 기획</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">상세 내용</span>
+                            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6; margin-top: 0.5rem;">
+                                모바일 화면 가독성에 완벽히 최적화된 카드뉴스 형태의 SNS 비주얼 소스를 제작했습니다. CJ제일제당의 고유 컬러 아이덴티티와 푸드 관련 실물 연출 컷을 활용하였으며, 직관적인 텍스트 카피 배치법과 화면 분할을 통해 클릭률 및 도달률을 30% 이상 성장시킬 수 있는 그리드형 콘텐츠를 완성했습니다.
+                            </p>
+                        </div>
+                        
+                        <a href="https://notefolio.net/work/461333" target="_blank" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%; justify-content: center;">
+                            포트폴리오 파일 열기 (Notefolio)
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project 04 Modal: 상세페이지 제작 -->
+    <div class="modal-overlay" id="modal-project-4">
+        <div class="retro-window">
+            <div class="window-header">
+                <div class="header-title">project_04_detailpage.xd</div>
+                <div class="header-controls">
+                    <button class="win-btn win-close" onclick="closeProjectModal('modal-project-4')">×</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="modal-project-layout">
+                    <div class="modal-project-media">
+                        <img class="modal-thumbnail" src="https://cdn-bastani.stunning.kr/prod/portfolios/b2f304bf-e09d-499e-b948-81afa02eb3c2/covers/b4Qjtvy4rFGnTizi.3C9enaDBAsVVf8y9.Frame%205%20%284%29.png.small?t=crop&q=60&f=webp&e=79x4360&s=640x640" alt="상세페이지 썸네일" />
+                    </div>
+                    <div class="modal-project-info">
+                        <span class="project-role" style="background: #ffd54f; margin-bottom: 0.5rem; color: #000;">WEB DESIGN & WRITING</span>
+                        <h3 class="modal-project-title">이커머스 제품 상세페이지 제작</h3>
+                        <p class="project-subtitle">구매 전환율 최적화를 위한 기획 및 디자인 실무</p>
+                        
+                        <div class="info-group">
+                            <span class="group-label">기본 정보</span>
+                            <span class="group-value">2026.02 ~ 2026.04 | 랜딩페이지 기획, 스토어 촬영 보정, 레이아웃 제작</span>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">사용 기술</span>
+                            <div class="project-skills" style="margin-top: 0.5rem;">
+                                <span class="skill-badge">Photoshop</span>
+                                <span class="skill-badge">Figma</span>
+                                <span class="skill-badge">HTML / CSS</span>
+                                <span class="skill-badge">스토리텔링 기획</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-group">
+                            <span class="group-label">작업 내용 및 효과</span>
+                            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6; margin-top: 0.5rem;">
+                                제품의 소구 포인트를 시각적으로 흥미롭게 풀어낸 상세페이지 레이아웃입니다. 화려함 대신 사용자 실사용 리뷰 및 기능 비교 차트를 전면에 내세우는 <strong>'데이터 기반 신뢰성 레이아웃'</strong>을 기획하였고, 텍스트 가독성을 최대로 높여 타깃 이탈률을 방지하는 실용적인 웹디자인 성과를 도출해냈습니다.
+                            </p>
+                        </div>
+                        
+                        <a href="https://notefolio.net/sj63557455/461447" target="_blank" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%; justify-content: center;">
+                            포트폴리오 파일 열기 (Notefolio)
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
